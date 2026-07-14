@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Knowledge Manager"
+  short_description: "Capture and retrieve reusable knowledge in Obsidian vaults."
+  default_prompt: "Use $obsidian-knowledge-manager to capture, organize, or retrieve reusable knowledge in my Obsidian vault."
