@@ -13,15 +13,15 @@ Resolve the vault root in this order:
 
 1. Use the path explicitly supplied by the user.
 2. Use the `OBSIDIAN_VAULT_PATH` environment variable when set.
-3. Use the current workspace when it contains `.obsidian/`, `Index.md`, or `00_Inbox/`.
+3. Use the current workspace if it contains `.obsidian/` or both `Index.md` and `00_Inbox/`. A single generic marker is only a candidate.
 4. Search only user-authorized workspace roots for likely vaults.
-5. Ask for the vault path only when no safe single match exists.
+5. Ask for the vault path when no safe single match exists. Never write to a weak or ambiguous candidate without confirmation.
 
 Treat `.obsidian/` as application configuration. Do not edit it unless the user explicitly asks.
 
 ## Inspect before acting
 
-1. Read `Memory.md` when present.
+1. For a read-only lookup of an explicitly named note, open that note first. Stop if it answers the request. Otherwise read `Memory.md` when present.
 2. Read `Index.md` or the vault's home/MOC note when present.
 3. Search filenames, headings, tags, aliases, and links before opening full notes.
 4. Open only the smallest set of relevant notes.
